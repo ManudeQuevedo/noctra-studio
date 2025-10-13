@@ -359,6 +359,10 @@
   .contents {
     display: contents;
   }
+
+  .grow {
+    flex-grow: 1;
+  }
 }
 
 /*# sourceMappingURL=src_app_globals_91e4631d.css.map*/
